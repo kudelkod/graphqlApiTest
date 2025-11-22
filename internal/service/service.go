@@ -7,6 +7,7 @@ import (
 	"grphqlApi/internal/domain"
 	"strconv"
 	"strings"
+	"sync"
 	"time"
 )
 
@@ -25,19 +26,45 @@ func NewYMLService(cfg *config.Config, apiProvider domain.APIProvider, fileWrite
 }
 
 func (s *YMLService) GenerateYML() error {
+	var allCategories []domain.Category
+	var allProducts []domain.Product
+
 	catCh := make(chan []domain.Category)
 	prCh := make(chan []domain.Product)
 
-	defer close(catCh)
-	defer close(prCh)
+	var wg sync.WaitGroup
+	var mu sync.Mutex
 
-	go s.getAllCategoriesWithPagination(catCh)
-	go s.getAllProductsWithPagination(prCh)
-	categories := <-catCh
-	products := <-prCh
+	wg.Add(1)
+	go s.getCategories(catCh, &wg)
 
-	filteredProducts := s.filterNewProducts(products)
-	ymlCatalog := s.createYMLCatalog(categories, filteredProducts)
+	wg.Add(1)
+	go s.getProducts(prCh, &wg)
+
+	wg.Add(1)
+	go func() {
+		defer wg.Done()
+		for cats := range catCh {
+			mu.Lock()
+			allCategories = append(allCategories, cats...)
+			mu.Unlock()
+		}
+	}()
+
+	wg.Add(1)
+	go func() {
+		defer wg.Done()
+		for products := range prCh {
+			filtered := s.filterNewProducts(products)
+			mu.Lock()
+			allProducts = append(allProducts, filtered...)
+			mu.Unlock()
+		}
+	}()
+
+	wg.Wait()
+
+	ymlCatalog := s.createYMLCatalog(allCategories, allProducts)
 
 	output, err := xml.MarshalIndent(ymlCatalog, "", "  ")
 	if err != nil {
@@ -53,8 +80,18 @@ func (s *YMLService) GenerateYML() error {
 	return nil
 }
 
+func (s *YMLService) getCategories(catCh chan []domain.Category, wg *sync.WaitGroup) {
+	defer wg.Done()
+	defer close(catCh)
+	s.getAllCategoriesWithPagination(catCh)
+}
+func (s *YMLService) getProducts(prCh chan []domain.Product, wg *sync.WaitGroup) {
+	defer wg.Done()
+	defer close(prCh)
+	s.getAllProductsWithPagination(prCh)
+}
+
 func (s *YMLService) getAllProductsWithPagination(prCh chan []domain.Product) {
-	var allProducts []domain.Product
 	offset := 0
 
 	for {
@@ -67,7 +104,7 @@ func (s *YMLService) getAllProductsWithPagination(prCh chan []domain.Product) {
 			break
 		}
 
-		allProducts = append(allProducts, products...)
+		prCh <- products
 		if len(products) < s.config.BatchSize {
 			break
 		}
@@ -75,12 +112,9 @@ func (s *YMLService) getAllProductsWithPagination(prCh chan []domain.Product) {
 		offset += s.config.BatchSize
 		time.Sleep(100 * time.Millisecond)
 	}
-
-	prCh <- allProducts
 }
 
 func (s *YMLService) getAllCategoriesWithPagination(catCh chan []domain.Category) {
-	var allCategories []domain.Category
 	offset := 0
 
 	for {
@@ -93,7 +127,7 @@ func (s *YMLService) getAllCategoriesWithPagination(catCh chan []domain.Category
 			break
 		}
 
-		allCategories = append(allCategories, categories...)
+		catCh <- categories
 
 		if len(categories) < s.config.BatchSize {
 			break
@@ -102,8 +136,6 @@ func (s *YMLService) getAllCategoriesWithPagination(catCh chan []domain.Category
 		offset += s.config.BatchSize
 		time.Sleep(100 * time.Millisecond)
 	}
-
-	catCh <- allCategories
 }
 
 func (s *YMLService) filterNewProducts(products []domain.Product) []domain.Product {
