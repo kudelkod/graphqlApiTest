@@ -1,0 +1,1233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="22000-11-00 00:00">
+  <shop>
+    <categories>
+      <category id="1" parentId="1">Главная</category>
+      <category id="4782" parentId="1">Бытовая техника</category>
+      <category id="173999" parentId="4782">Холодильники</category>
+      <category id="174001" parentId="1">Смартфоны, ТВ и электроника</category>
+      <category id="174002" parentId="174001">Умные часы</category>
+      <category id="174003" parentId="174001">Смартфоны</category>
+      <category id="174004" parentId="1">Компьютеры и периферия</category>
+      <category id="174006" parentId="174004">Ноутбуки</category>
+      <category id="174007" parentId="174004">Планшеты</category>
+      <category id="174008" parentId="1">Мебель</category>
+      <category id="174013" parentId="1">Дом и сад</category>
+      <category id="174014" parentId="174013">Культиваторы</category>
+      <category id="174015" parentId="174013">Триммеры</category>
+      <category id="174017" parentId="1">Авто и мото</category>
+      <category id="174018" parentId="174017">Автомагнитолы</category>
+      <category id="174019" parentId="174017">Автосигнализации</category>
+      <category id="174020" parentId="174017">Автомобильные аккумуляторы</category>
+      <category id="174021" parentId="1">Товары для детей</category>
+      <category id="174022" parentId="174021">Автокресла</category>
+      <category id="174023" parentId="174021">Коляски</category>
+      <category id="174024" parentId="1">Спорт</category>
+      <category id="174025" parentId="174024">Велосипеды</category>
+      <category id="174026" parentId="174024">Самокаты</category>
+      <category id="174027" parentId="4782">Телевизоры</category>
+      <category id="174028" parentId="174008">Офисные кресла и стулья</category>
+      <category id="174029" parentId="174004">Видеокарты</category>
+      <category id="174030" parentId="174008">Матрасы</category>
+    </categories>
+    <offers>
+      <offer id="5411">
+        <price>2399</price>
+        <categoryId>173999</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-140042-1.webp</picture>
+        <name>Встраиваемый холодильник BEKO CBI 7771</name>
+        <barcode>140042</barcode>
+      </offer>
+      <offer id="5412">
+        <price>1999</price>
+        <categoryId>173999</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-214072-1.webp</picture>
+        <name> Холодильник Bosch KGE39XL20R</name>
+        <barcode>214072</barcode>
+      </offer>
+      <offer id="5413">
+        <price>2599</price>
+        <categoryId>173999</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-324989-1.webp</picture>
+        <name>Встраиваемый холодильник Liebherr IKB 2320 Premium BioFresh</name>
+        <barcode>324989</barcode>
+      </offer>
+      <offer id="5414">
+        <price>1999</price>
+        <categoryId>173999</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-353699-1.webp</picture>
+        <name>Встраиваемый холодильник AEG SCS 61800 FF</name>
+        <barcode>353699</barcode>
+      </offer>
+      <offer id="5415">
+        <price>1999</price>
+        <categoryId>173999</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-354536-1.webp</picture>
+        <name>Холодильник ATLANT МХМ 2826-00</name>
+        <barcode>354536</barcode>
+      </offer>
+      <offer id="5416">
+        <price>2099</price>
+        <categoryId>173999</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-404383-1.webp</picture>
+        <name>Встраиваемый холодильник Ascoli ADRF229BI</name>
+        <barcode>404383</barcode>
+      </offer>
+      <offer id="5417">
+        <price>1999</price>
+        <categoryId>173999</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-588377-1.webp</picture>
+        <name> Mitsubishi Electric MR-FR51H-SWH-R</name>
+        <barcode>588377</barcode>
+      </offer>
+      <offer id="5418">
+        <price>2299</price>
+        <categoryId>173999</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-652694-1.webp</picture>
+        <name>Однокамерный холодильник Kraft BR-50I</name>
+        <barcode>652694</barcode>
+      </offer>
+      <offer id="5419">
+        <price>2299</price>
+        <categoryId>173999</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-917558-1.webp</picture>
+        <name>Однокамерный холодильник Korting KSI 1221</name>
+        <barcode>917558</barcode>
+      </offer>
+      <offer id="5420">
+        <price>2100</price>
+        <categoryId>174027</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-180045-1.webp</picture>
+        <name>Телевизор Philips 40PFL8008S/60</name>
+        <barcode>180045</barcode>
+      </offer>
+      <offer id="5421">
+        <price>1950</price>
+        <categoryId>174027</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-352010-1.webp</picture>
+        <name>Телевизор Panasonic TX-49ES400E</name>
+        <barcode>352010</barcode>
+      </offer>
+      <offer id="5422">
+        <price>2000</price>
+        <categoryId>174027</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-415372-1.webp</picture>
+        <name>Телевизор Harper 40F6750TS</name>
+        <barcode>415372</barcode>
+      </offer>
+      <offer id="5423">
+        <price>1950</price>
+        <categoryId>174027</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-448356-1.webp</picture>
+        <name>Телевизор Erisson 32HLE21T2SM</name>
+        <barcode>448356</barcode>
+      </offer>
+      <offer id="5424">
+        <price>2200</price>
+        <categoryId>174027</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-463435-1.webp</picture>
+        <name>Телевизор Erisson 28HLE19T2SM</name>
+        <barcode>463435</barcode>
+      </offer>
+      <offer id="5425">
+        <price>2000</price>
+        <categoryId>174027</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-494887-1.webp</picture>
+        <name>Телевизор Harper 40F720TS</name>
+        <barcode>494887</barcode>
+      </offer>
+      <offer id="5426">
+        <price>2000</price>
+        <categoryId>174027</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-536487-1.webp</picture>
+        <name>Телевизор BBK 32LEX-7290/TS2C</name>
+        <barcode>536487</barcode>
+      </offer>
+      <offer id="5427">
+        <price>1899</price>
+        <categoryId>174027</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-545105-1.webp</picture>
+        <name>Телевизор Irbis 50S01UD321B</name>
+        <barcode>545105</barcode>
+      </offer>
+      <offer id="5428">
+        <price>2050</price>
+        <categoryId>174027</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-775049-1.webp</picture>
+        <name>Телевизор Hisense 75U7KQ</name>
+        <barcode>775049</barcode>
+      </offer>
+      <offer id="5430">
+        <price>649</price>
+        <categoryId>174002</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-553636-1.webp</picture>
+        <name>Умные часы Amazfit Bip U Pro (черный)</name>
+        <barcode>553636</barcode>
+      </offer>
+      <offer id="5431">
+        <price>599</price>
+        <categoryId>174002</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-561033-1.webp</picture>
+        <name>Умные часы Apple Watch SE Nike 44mm Aluminum Space Gray (MYYK2)</name>
+        <barcode>561033</barcode>
+      </offer>
+      <offer id="5432">
+        <price>619</price>
+        <categoryId>174002</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-584945-1.webp</picture>
+        <name>Гибридные умные часы Amazfit T-Rex Pro (черный)</name>
+        <barcode>584945</barcode>
+      </offer>
+      <offer id="5433">
+        <price>439</price>
+        <categoryId>174002</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-646635-1.webp</picture>
+        <name>Amazfit Bip 3 Pro</name>
+        <barcode>646635</barcode>
+      </offer>
+      <offer id="5434">
+        <price>489</price>
+        <categoryId>174002</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-666848-1.webp</picture>
+        <name>Cмарт-часы Maimo Watch R GPS (синий)</name>
+        <barcode>666848</barcode>
+      </offer>
+      <offer id="5435">
+        <price>579</price>
+        <categoryId>174002</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-715012-1.webp</picture>
+        <name>Умные часы Dizo Watch 2 (черный)</name>
+        <barcode>715012</barcode>
+      </offer>
+      <offer id="5436">
+        <price>549</price>
+        <categoryId>174002</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-793975-1.webp</picture>
+        <name>Умные часы Garmin Instinct Crossover Solar Tactical Edition 45 мм (черный)</name>
+        <barcode>793975</barcode>
+      </offer>
+      <offer id="5437">
+        <price>639</price>
+        <categoryId>174002</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-819572-1.webp</picture>
+        <name>Умные часы Haylou Solar Pro (черный)</name>
+        <barcode>819572</barcode>
+      </offer>
+      <offer id="5438">
+        <price>419</price>
+        <categoryId>174002</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-876292-1.webp</picture>
+        <name>Умные часы Apple Watch Series 10 42 мм (алюминиевый корпус, розовое золото/сливовый, нейлоновый ремешок)</name>
+        <barcode>876292</barcode>
+      </offer>
+      <offer id="5440">
+        <price>2000</price>
+        <categoryId>174003</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-253159-1.webp</picture>
+        <name>Смартфон Lenovo A1000</name>
+        <barcode>253159</barcode>
+      </offer>
+      <offer id="5441">
+        <price>1800</price>
+        <categoryId>174003</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-323499-1.webp</picture>
+        <name>Смартфон LG G5 SE Titan (H840)</name>
+        <barcode>323499</barcode>
+      </offer>
+      <offer id="5442">
+        <price>1300</price>
+        <categoryId>174003</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-340898-1.webp</picture>
+        <name>Смартфон Doogee BL5000 Blue</name>
+        <barcode>340898</barcode>
+      </offer>
+      <offer id="5444">
+        <price>1650</price>
+        <categoryId>174003</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-407520-1.webp</picture>
+        <name>Смартфон Meizu Note 9 4Gb/128Gb Blue</name>
+        <barcode>407520</barcode>
+      </offer>
+      <offer id="5445">
+        <price>1550</price>
+        <categoryId>174003</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-416661-1.webp</picture>
+        <name>Смартфон Meizu 16Xs 6Gb/64Gb Black (китайская версия)</name>
+        <barcode>416661</barcode>
+      </offer>
+      <offer id="5446">
+        <price>1700</price>
+        <categoryId>174003</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-630450-1.webp</picture>
+        <name>Смартфон Inoi A52 Lite 32GB (синий)</name>
+        <barcode>630450</barcode>
+      </offer>
+      <offer id="5447">
+        <price>1400</price>
+        <categoryId>174003</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-960709-1.webp</picture>
+        <name>Смартфон Doogee Blade 20 Turbo 8GB/256GB (черный)</name>
+        <barcode>960709</barcode>
+      </offer>
+      <offer id="5448">
+        <price>1250</price>
+        <categoryId>174003</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-978499-1.webp</picture>
+        <name>Смартфон Motorola Moto G 5G (2024) 4GB/128GB (темно-зеленый)</name>
+        <barcode>978499</barcode>
+      </offer>
+      <offer id="5449">
+        <price>1950</price>
+        <categoryId>174003</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-984804-1.webp</picture>
+        <name>Смартфон Huawei Pura 80 Pro LMR-LX9 12GB/512GB (черный)</name>
+        <barcode>984804</barcode>
+      </offer>
+      <offer id="5452">
+        <price>1200</price>
+        <categoryId>174007</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-302441-1.webp</picture>
+        <name>Планшет Acer Switch Alpha 12 SA5-271 256GB Silver (NT.LCDER.015)</name>
+        <barcode>302441</barcode>
+      </offer>
+      <offer id="5456">
+        <price>800</price>
+        <categoryId>174007</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-767777-1.webp</picture>
+        <name>MatePad T 8 Kob2-L09 2GB/16GB LTE Blue</name>
+        <barcode>767777</barcode>
+      </offer>
+      <offer id="5457">
+        <price>1050</price>
+        <categoryId>174007</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-819587-1.webp</picture>
+        <name>Планшет Doogee T20 mini Kid 4GB/128GB LTE (желтый)</name>
+        <barcode>819587</barcode>
+      </offer>
+      <offer id="5458">
+        <price>850</price>
+        <categoryId>174007</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-952176-1.webp</picture>
+        <name>Планшет Samsung Galaxy Tab S10 FE+ Wi-Fi SM-X620 8GB/128GB (серый)</name>
+        <barcode>952176</barcode>
+      </offer>
+      <offer id="5459">
+        <price>900</price>
+        <categoryId>174007</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-963522-1.webp</picture>
+        <name>Планшет Blackview Mega 8 12GB/256GB (серый)</name>
+        <barcode>963522</barcode>
+      </offer>
+      <offer id="5462">
+        <price>1999</price>
+        <categoryId>174006</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-393321-1.webp</picture>
+        <name>Ноутбук Asus X560UD-BQ054</name>
+        <barcode>393321</barcode>
+      </offer>
+      <offer id="5463">
+        <price>2400</price>
+        <categoryId>174006</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-418798-1.webp</picture>
+        <name>Ноутбук Dell Alienware M17 (M17-8352)</name>
+        <barcode>418798</barcode>
+      </offer>
+      <offer id="5464">
+        <price>2600</price>
+        <categoryId>174006</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-548545-1.webp</picture>
+        <name>Ноутбук ASUS VivoBook S431FA-AM001R</name>
+        <barcode>548545</barcode>
+      </offer>
+      <offer id="5465">
+        <price>2840</price>
+        <categoryId>174006</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-601731-1.webp</picture>
+        <name>Ноутбук Dell XPS 13 9310 (9310-2477)</name>
+        <barcode>601731</barcode>
+      </offer>
+      <offer id="5466">
+        <price>2500</price>
+        <categoryId>174006</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-630124-1.webp</picture>
+        <name>Ноутбук Dell Precision 15 7560-7333</name>
+        <barcode>630124</barcode>
+      </offer>
+      <offer id="5467">
+        <price>2340</price>
+        <categoryId>174006</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-654091-1.webp</picture>
+        <name>Игровой ноутбук Asus ROG FLOW X16 GV601RW-M5048W</name>
+        <barcode>654091</barcode>
+      </offer>
+      <offer id="5468">
+        <price>2500</price>
+        <categoryId>174006</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-800081-1.webp</picture>
+        <name>Ноутбук Digma EVE 15 P418 NN5158CXW02</name>
+        <barcode>800081</barcode>
+      </offer>
+      <offer id="5469">
+        <price>2499</price>
+        <categoryId>174006</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-956835-1.webp</picture>
+        <name>Игровой ноутбук Acer Nitro V 16 ANV16-41-R9PM NH.QRUCD.007</name>
+        <barcode>956835</barcode>
+      </offer>
+      <offer id="5470">
+        <price>150</price>
+        <categoryId>174026</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-236796-1.webp</picture>
+        <name>Самокат NOVATRACK Plotter X61897</name>
+        <barcode>236796</barcode>
+      </offer>
+      <offer id="5471">
+        <price>200</price>
+        <categoryId>174026</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-264068-1.webp</picture>
+        <name>Самокат iTrike Maxi</name>
+        <barcode>264068</barcode>
+      </offer>
+      <offer id="5472">
+        <price>160</price>
+        <categoryId>174026</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-268929-1.webp</picture>
+        <name>Самокат Corol L-306</name>
+        <barcode>268929</barcode>
+      </offer>
+      <offer id="5473">
+        <price>150</price>
+        <categoryId>174026</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-301516-1.webp</picture>
+        <name>Самокат JD Bug TC66 Kidz Swayer Blue</name>
+        <barcode>301516</barcode>
+      </offer>
+      <offer id="5474">
+        <price>170</price>
+        <categoryId>174026</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-398773-1.webp</picture>
+        <name>Самокат Ateox Move 230 black</name>
+        <barcode>398773</barcode>
+      </offer>
+      <offer id="5475">
+        <price>150</price>
+        <categoryId>174026</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-503059-1.webp</picture>
+        <name>Самокат Novatrack Pixel BL Multicolor 110A.PIXEL.MC20</name>
+        <barcode>503059</barcode>
+      </offer>
+      <offer id="5476">
+        <price>150</price>
+        <categoryId>174026</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-634280-1.webp</picture>
+        <name>Самокат Cosmoride Blot 2020 (голубой)</name>
+        <barcode>634280</barcode>
+      </offer>
+      <offer id="5477">
+        <price>170</price>
+        <categoryId>174026</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-827763-1.webp</picture>
+        <name>Самокат 21st scooter Maxi (салатовый)</name>
+        <barcode>827763</barcode>
+      </offer>
+      <offer id="5478">
+        <price>150</price>
+        <categoryId>174026</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-837465-1.webp</picture>
+        <name>Cамокат Tech Team 145R Evolution Lux 2024 (красный)</name>
+        <barcode>837465</barcode>
+      </offer>
+      <offer id="5479">
+        <price>160</price>
+        <categoryId>174026</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-956892-1.webp</picture>
+        <name>Cамокат Tech Team Compass 2024 (селадон/фиолетовый)</name>
+        <barcode>956892</barcode>
+      </offer>
+      <offer id="5480">
+        <price>550</price>
+        <categoryId>174025</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-208773-1.webp</picture>
+        <name>Велосипед Micargi Tahiti 24F</name>
+        <barcode>208773</barcode>
+      </offer>
+      <offer id="5481">
+        <price>600</price>
+        <categoryId>174025</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-208778-1.webp</picture>
+        <name>Велосипед Micargi Jetta F</name>
+        <barcode>208778</barcode>
+      </offer>
+      <offer id="5482">
+        <price>540</price>
+        <categoryId>174025</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-230691-1.webp</picture>
+        <name>Велосипед AIST 26-210</name>
+        <barcode>230691</barcode>
+      </offer>
+      <offer id="5483">
+        <price>600</price>
+        <categoryId>174025</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-310738-1.webp</picture>
+        <name>Велосипед Sport Start Colorful 29&amp;#34; (2017)</name>
+        <barcode>310738</barcode>
+      </offer>
+      <offer id="5484">
+        <price>600</price>
+        <categoryId>174025</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-352379-1.webp</picture>
+        <name>Велосипед Cannondale Trail 2 29 (2015)</name>
+        <barcode>352379</barcode>
+      </offer>
+      <offer id="5485">
+        <price>450</price>
+        <categoryId>174025</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-560427-1.webp</picture>
+        <name>Велосипед Bravo Tango 26 2021</name>
+        <barcode>560427</barcode>
+      </offer>
+      <offer id="5486">
+        <price>610</price>
+        <categoryId>174025</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-560479-1.webp</picture>
+        <name>Apache 29 3.0 disc р.21 2021 (черный/серый)</name>
+        <barcode>560479</barcode>
+      </offer>
+      <offer id="5487">
+        <price>600</price>
+        <categoryId>174025</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-961495-1.webp</picture>
+        <name>Велосипед Krakken Krabs 1.0 24 2025 (24, бирюзовый)</name>
+        <barcode>961495</barcode>
+      </offer>
+      <offer id="5488">
+        <price>800</price>
+        <categoryId>174025</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-961738-1.webp</picture>
+        <name>Велосипед Stalker Delta 27.2 D р.15 2025 (салатовый)</name>
+        <barcode>961738</barcode>
+      </offer>
+      <offer id="5491">
+        <price>1500</price>
+        <categoryId>174014</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-261106-1.webp</picture>
+        <name>Культиватор Meccanica Benassi RL 7 H</name>
+        <barcode>261106</barcode>
+      </offer>
+      <offer id="5492">
+        <price>1410</price>
+        <categoryId>174014</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-297610-1.webp</picture>
+        <name>Культиватор Hammer RT-50A </name>
+        <barcode>297610</barcode>
+      </offer>
+      <offer id="5493">
+        <price>1000</price>
+        <categoryId>174014</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-380726-1.webp</picture>
+        <name>Культиватор Asilak SL-151</name>
+        <barcode>380726</barcode>
+      </offer>
+      <offer id="5494">
+        <price>950</price>
+        <categoryId>174014</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-495277-1.webp</picture>
+        <name>Культиватор Sich MB-9 Rato R270</name>
+        <barcode>495277</barcode>
+      </offer>
+      <offer id="5495">
+        <price>1350</price>
+        <categoryId>174014</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-621038-1.webp</picture>
+        <name>Культиватор Brado GT-1600SX без колес</name>
+        <barcode>621038</barcode>
+      </offer>
+      <offer id="5496">
+        <price>1250</price>
+        <categoryId>174014</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-621043-1.webp</picture>
+        <name>Культиватор Brado GT-1800SX колеса 19х7-8</name>
+        <barcode>621043</barcode>
+      </offer>
+      <offer id="5497">
+        <price>1150</price>
+        <categoryId>174014</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-621235-1.webp</picture>
+        <name>Культиватор Mantis Kioritz 2T</name>
+        <barcode>621235</barcode>
+      </offer>
+      <offer id="5498">
+        <price>900</price>
+        <categoryId>174014</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-814279-1.webp</picture>
+        <name>Культиватор Skiper ET9000</name>
+        <barcode>814279</barcode>
+      </offer>
+      <offer id="5499">
+        <price>1600</price>
+        <categoryId>174014</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-860889-1.webp</picture>
+        <name>Культиватор AL-KO Comfort MH 1150 113972</name>
+        <barcode>860889</barcode>
+      </offer>
+      <offer id="5501">
+        <price>490</price>
+        <categoryId>174015</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-313157-1.webp</picture>
+        <name>Триммер аккумуляторный Bosch ART 26 Easytrim Accu (0.600.878.J00)</name>
+        <barcode>313157</barcode>
+      </offer>
+      <offer id="5503">
+        <price>430</price>
+        <categoryId>174015</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-419787-1.webp</picture>
+        <name>Триммер аккумуляторный Black&amp;#38;Decker GLC3630L20-QW</name>
+        <barcode>419787</barcode>
+      </offer>
+      <offer id="5504">
+        <price>360</price>
+        <categoryId>174015</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-466181-1.webp</picture>
+        <name>Триммер аккумуляторный AL-KO GT 4030 Energy Flex (без АКБ)</name>
+        <barcode>466181</barcode>
+      </offer>
+      <offer id="5505">
+        <price>450</price>
+        <categoryId>174015</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-829803-1.webp</picture>
+        <name>Триммер бензиновый Daewoo DABC 420E</name>
+        <barcode>829803</barcode>
+      </offer>
+      <offer id="5506">
+        <price>400</price>
+        <categoryId>174015</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-831251-1.webp</picture>
+        <name>Триммер бензиновый P.I.T. MGT-56</name>
+        <barcode>831251</barcode>
+      </offer>
+      <offer id="5507">
+        <price>380</price>
+        <categoryId>174015</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-955523-1.webp</picture>
+        <name>Триммер аккумуляторный Makita UR100DWAE (с 2-мя АКБ)</name>
+        <barcode>955523</barcode>
+      </offer>
+      <offer id="5508">
+        <price>470</price>
+        <categoryId>174015</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-956145-1.webp</picture>
+        <name>Триммер аккумуляторный Milwaukee M18 BLLT-0 (без АКБ)</name>
+        <barcode>956145</barcode>
+      </offer>
+      <offer id="5509">
+        <price>500</price>
+        <categoryId>174015</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-961895-1.webp</picture>
+        <name>Триммер бензиновый Startul Garden SG1025</name>
+        <barcode>961895</barcode>
+      </offer>
+      <offer id="5510">
+        <price>410</price>
+        <categoryId>174022</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-265769-1.webp</picture>
+        <name>Автокресло Coletto Savona Classic/Decor</name>
+        <barcode>265769</barcode>
+      </offer>
+      <offer id="5511">
+        <price>400</price>
+        <categoryId>174022</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-290345-1.webp</picture>
+        <name>Автокресло Lorelli Lifesaver (Beige)</name>
+        <barcode>290345</barcode>
+      </offer>
+      <offer id="5512">
+        <price>260</price>
+        <categoryId>174022</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-298111-1.webp</picture>
+        <name>Автокресло Lorelli Magic+SPS Premium (grey stars)</name>
+        <barcode>298111</barcode>
+      </offer>
+      <offer id="5513">
+        <price>290</price>
+        <categoryId>174022</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-630921-1.webp</picture>
+        <name>Автокресло Panda Baby Dreams (черный)</name>
+        <barcode>630921</barcode>
+      </offer>
+      <offer id="5514">
+        <price>390</price>
+        <categoryId>174022</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-690845-1.webp</picture>
+        <name>Kiddy Cruiser USA (mumbai)</name>
+        <barcode>690845</barcode>
+      </offer>
+      <offer id="5515">
+        <price>360</price>
+        <categoryId>174022</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-690860-1.webp</picture>
+        <name>Babyhit UniGuard (красный)</name>
+        <barcode>690860</barcode>
+      </offer>
+      <offer id="5516">
+        <price>300</price>
+        <categoryId>174022</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-725230-1.webp</picture>
+        <name>Автокресло Farfello Х30 (велюр, серый/черный)</name>
+        <barcode>725230</barcode>
+      </offer>
+      <offer id="5517">
+        <price>250</price>
+        <categoryId>174022</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-725441-1.webp</picture>
+        <name>Автокресло Concord Transformer iTech (whale blue)</name>
+        <barcode>725441</barcode>
+      </offer>
+      <offer id="5518">
+        <price>330</price>
+        <categoryId>174022</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-816950-1.webp</picture>
+        <name>Автокресло Farfello KS-2150/a (Black)</name>
+        <barcode>816950</barcode>
+      </offer>
+      <offer id="5519">
+        <price>330</price>
+        <categoryId>174022</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-819274-1.webp</picture>
+        <name>Автокресло Nuovita Maczione NiS2-1 (синий)</name>
+        <barcode>819274</barcode>
+      </offer>
+      <offer id="5521">
+        <price>810</price>
+        <categoryId>174023</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-669168-1.webp</picture>
+        <name>Универсальная коляска Aimile Original New Silver NDS-1 (зеленый)</name>
+        <barcode>669168</barcode>
+      </offer>
+      <offer id="5523">
+        <price>520</price>
+        <categoryId>174023</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-750863-1.webp</picture>
+        <name>Детская прогулочная коляска Cosatto Supa 3 (unicorn land)</name>
+        <barcode>750863</barcode>
+      </offer>
+      <offer id="5524">
+        <price>490</price>
+        <categoryId>174023</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-751461-1.webp</picture>
+        <name>Детская прогулочная коляска MOWbaby Cross Gold / RA089 (beige)</name>
+        <barcode>751461</barcode>
+      </offer>
+      <offer id="5526">
+        <price>680</price>
+        <categoryId>174023</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-842466-1.webp</picture>
+        <name>Детская прогулочная коляска Lorelli Myla (Arctic Blue)</name>
+        <barcode>842466</barcode>
+      </offer>
+      <offer id="5528">
+        <price>500</price>
+        <categoryId>174023</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-900882-1.webp</picture>
+        <name>Детская прогулочная коляска Chicco Goody Plus (graphite)</name>
+        <barcode>900882</barcode>
+      </offer>
+      <offer id="5530">
+        <price>280</price>
+        <categoryId>174018</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-91081-1.webp</picture>
+        <name>Автомагнитола Kenwood KDC-4547UW</name>
+        <barcode>91081</barcode>
+      </offer>
+      <offer id="5531">
+        <price>270</price>
+        <categoryId>174018</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-152123-1.webp</picture>
+        <name>Автомагнитола Sony DSX-A30E</name>
+        <barcode>152123</barcode>
+      </offer>
+      <offer id="5532">
+        <price>180</price>
+        <categoryId>174018</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-152128-1.webp</picture>
+        <name>Автомагнитола Sony CDX-GT565UV</name>
+        <barcode>152128</barcode>
+      </offer>
+      <offer id="5533">
+        <price>160</price>
+        <categoryId>174018</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-348987-1.webp</picture>
+        <name>Автомагнитола ACV AD-1010</name>
+        <barcode>348987</barcode>
+      </offer>
+      <offer id="5534">
+        <price>260</price>
+        <categoryId>174018</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-432078-1.webp</picture>
+        <name>Автомагнитола Soundmax SM-CCR3072F</name>
+        <barcode>432078</barcode>
+      </offer>
+      <offer id="5535">
+        <price>250</price>
+        <categoryId>174018</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-491576-1.webp</picture>
+        <name>Автомагнитола Soundmax SM-CCR3184FB</name>
+        <barcode>491576</barcode>
+      </offer>
+      <offer id="5536">
+        <price>200</price>
+        <categoryId>174018</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-491595-1.webp</picture>
+        <name>Автомагнитола Velas VCU-502</name>
+        <barcode>491595</barcode>
+      </offer>
+      <offer id="5537">
+        <price>170</price>
+        <categoryId>174018</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-707267-1.webp</picture>
+        <name>Автомагнитола Premiera MVH-150</name>
+        <barcode>707267</barcode>
+      </offer>
+      <offer id="5538">
+        <price>300</price>
+        <categoryId>174018</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-737863-1.webp</picture>
+        <name>Автомагнитола Kenwood KDC-BT660U</name>
+        <barcode>737863</barcode>
+      </offer>
+      <offer id="5539">
+        <price>230</price>
+        <categoryId>174018</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-946925-1.webp</picture>
+        <name>Автомагнитола ACV AD-9006 DSP</name>
+        <barcode>946925</barcode>
+      </offer>
+      <offer id="5540">
+        <price>440</price>
+        <categoryId>174019</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-147769-1.webp</picture>
+        <name>Автосигнализация A.P.S. 2700</name>
+        <barcode>147769</barcode>
+      </offer>
+      <offer id="5541">
+        <price>420</price>
+        <categoryId>174019</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-151398-1.webp</picture>
+        <name>Автосигнализация Alligator M-2200</name>
+        <barcode>151398</barcode>
+      </offer>
+      <offer id="5542">
+        <price>280</price>
+        <categoryId>174019</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-196423-1.webp</picture>
+        <name>Автосигнализация Alligator SP-30</name>
+        <barcode>196423</barcode>
+      </offer>
+      <offer id="5543">
+        <price>250</price>
+        <categoryId>174019</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-199017-1.webp</picture>
+        <name>Автосигнализация Cenmax Vigilant ST11-D</name>
+        <barcode>199017</barcode>
+      </offer>
+      <offer id="5544">
+        <price>400</price>
+        <categoryId>174019</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-224119-1.webp</picture>
+        <name>Автосигнализация Cenmax A-700</name>
+        <barcode>224119</barcode>
+      </offer>
+      <offer id="5545">
+        <price>380</price>
+        <categoryId>174019</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-305875-1.webp</picture>
+        <name>Автосигнализация Pandora DX-50</name>
+        <barcode>305875</barcode>
+      </offer>
+      <offer id="5546">
+        <price>400</price>
+        <categoryId>174019</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-432460-1.webp</picture>
+        <name>Автосигнализация Centurion 7</name>
+        <barcode>432460</barcode>
+      </offer>
+      <offer id="5547">
+        <price>380</price>
+        <categoryId>174019</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-432683-1.webp</picture>
+        <name>Автосигнализация Pandora DXL 4710</name>
+        <barcode>432683</barcode>
+      </offer>
+      <offer id="5548">
+        <price>320</price>
+        <categoryId>174019</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-432694-1.webp</picture>
+        <name>Автосигнализация Pandect X-3190</name>
+        <barcode>432694</barcode>
+      </offer>
+      <offer id="5549">
+        <price>350</price>
+        <categoryId>174019</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-950633-1.webp</picture>
+        <name>Автосигнализация Pandora VX 4G GPS v2</name>
+        <barcode>950633</barcode>
+      </offer>
+      <offer id="5552">
+        <price>400</price>
+        <categoryId>174020</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-190870-1.webp</picture>
+        <name>Аккумулятор A-Mega Premium (190Ah)</name>
+        <barcode>190870</barcode>
+      </offer>
+      <offer id="5553">
+        <price>350</price>
+        <categoryId>174020</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-301923-1.webp</picture>
+        <name>Аккумулятор Bosch S4 021 (45Ah)</name>
+        <barcode>301923</barcode>
+      </offer>
+      <offer id="5554">
+        <price>380</price>
+        <categoryId>174020</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-301929-1.webp</picture>
+        <name>Аккумулятор Bosch S4 026 (70Ah)</name>
+        <barcode>301929</barcode>
+      </offer>
+      <offer id="5555">
+        <price>5650</price>
+        <categoryId>174020</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-375332-1.webp</picture>
+        <name>Аккумулятор Tenax HighLine 548405 (68Ah)</name>
+        <barcode>375332</barcode>
+      </offer>
+      <offer id="5556">
+        <price>450</price>
+        <categoryId>174020</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-552429-1.webp</picture>
+        <name>Аккумулятор ISTA OBERON OPTIMA 6СТ-60E (60Ah)</name>
+        <barcode>552429</barcode>
+      </offer>
+      <offer id="5557">
+        <price>390</price>
+        <categoryId>174020</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-563170-1.webp</picture>
+        <name>Аккумулятор Kainar JR (100Ah)</name>
+        <barcode>563170</barcode>
+      </offer>
+      <offer id="5558">
+        <price>630</price>
+        <categoryId>174020</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-568554-1.webp</picture>
+        <name>Аккумулятор Tesla Premium Energy 90 R low (90Ah)</name>
+        <barcode>568554</barcode>
+      </offer>
+      <offer id="5559">
+        <price>500</price>
+        <categoryId>174020</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-852279-1.webp</picture>
+        <name>Аккумулятор Kainar Asia 65 JL (65Ah)</name>
+        <barcode>852279</barcode>
+      </offer>
+      <offer id="5564">
+        <price>3000</price>
+        <categoryId>174029</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-586688-1.webp</picture>
+        <name>Видеокарта Asus ROG Strix GeForce RTX 3080 Ti OC Edition 12GB GDDR6X</name>
+        <barcode>586688</barcode>
+      </offer>
+      <offer id="5565">
+        <price>2500</price>
+        <categoryId>174029</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-586711-1.webp</picture>
+        <name>Видеокарта EVGA GeForce RTX 3080 Ti FTW3 Ultra Gaming 12GB GDDR6X 12G-P5-3967-KR</name>
+        <barcode>586711</barcode>
+      </offer>
+      <offer id="5566">
+        <price>2500</price>
+        <categoryId>174029</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-610376-1.webp</picture>
+        <name>Видеокарта Manli RTX 3070 Gallardo (M-NRTX3070G/6RGHPPPV2-M2502) LHR</name>
+        <barcode>610376</barcode>
+      </offer>
+      <offer id="5567">
+        <price>2200</price>
+        <categoryId>174029</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-738031-1.webp</picture>
+        <name>Видеокарта ASUS Radeon RX 7900 XT 20GB GDDR6 RX7900XT-20G</name>
+        <barcode>738031</barcode>
+      </offer>
+      <offer id="5568">
+        <price>2199</price>
+        <categoryId>174029</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-788768-1.webp</picture>
+        <name>Видеокарта Maxsun GeForce RTX 4070 iCraft OC 12G</name>
+        <barcode>788768</barcode>
+      </offer>
+      <offer id="5569">
+        <price>2500</price>
+        <categoryId>174029</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-788771-1.webp</picture>
+        <name>Видеокарта Maxsun GeForce RTX 4060 iCraft OC 8G Limited X2</name>
+        <barcode>788771</barcode>
+      </offer>
+      <offer id="5570">
+        <price>850</price>
+        <categoryId>174028</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-241731-1.webp</picture>
+        <name>Кресло King Style Drake</name>
+        <barcode>241731</barcode>
+      </offer>
+      <offer id="5571">
+        <price>800</price>
+        <categoryId>174028</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-324825-1.webp</picture>
+        <name>Геймерское кресло Red Square RSQ-50016 Lux Red</name>
+        <barcode>324825</barcode>
+      </offer>
+      <offer id="5572">
+        <price>500</price>
+        <categoryId>174028</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-683669-1.webp</picture>
+        <name>Кресло Evolution Racer</name>
+        <barcode>683669</barcode>
+      </offer>
+      <offer id="5573">
+        <price>450</price>
+        <categoryId>174028</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-683671-1.webp</picture>
+        <name>Кресло GameLab Monos Black (GL-500)</name>
+        <barcode>683671</barcode>
+      </offer>
+      <offer id="5574">
+        <price>700</price>
+        <categoryId>174028</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-684902-1.webp</picture>
+        <name>Кресло King Style KP-11 (темно-коричневый)</name>
+        <barcode>684902</barcode>
+      </offer>
+      <offer id="5575">
+        <price>600</price>
+        <categoryId>174028</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-804666-1.webp</picture>
+        <name>Кресло AksHome King KF (коричневый бриллиант)</name>
+        <barcode>804666</barcode>
+      </offer>
+      <offer id="5576">
+        <price>600</price>
+        <categoryId>174028</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-854731-1.webp</picture>
+        <name>Кресло Brabix Quadro EX-524 (черный)</name>
+        <barcode>854731</barcode>
+      </offer>
+      <offer id="5577">
+        <price>650</price>
+        <categoryId>174028</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-931544-1.webp</picture>
+        <name>Геймерское кресло AKRacing Core EX SE</name>
+        <barcode>931544</barcode>
+      </offer>
+      <offer id="5578">
+        <price>550</price>
+        <categoryId>174028</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-943927-1.webp</picture>
+        <name>Геймерское кресло byRoom Game Nerf GF-8066 -BRW (черный/красный/белый)</name>
+        <barcode>943927</barcode>
+      </offer>
+      <offer id="5579">
+        <price>900</price>
+        <categoryId>174028</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-966016-1.webp</picture>
+        <name>Игровое кресло Calviano Asti Ultimato (dark grey fabric)</name>
+        <barcode>966016</barcode>
+      </offer>
+      <offer id="5580">
+        <price>550</price>
+        <categoryId>174030</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-243681-1.webp</picture>
+        <name>Детский матрас BamBola Coir Nature 6</name>
+        <barcode>243681</barcode>
+      </offer>
+      <offer id="5581">
+        <price>500</price>
+        <categoryId>174030</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-315069-1.webp</picture>
+        <name>Детский матрас BamBola ROUND HOLO + KOKOS 8</name>
+        <barcode>315069</barcode>
+      </offer>
+      <offer id="5582">
+        <price>440</price>
+        <categoryId>174030</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-761736-1.webp</picture>
+        <name>Матрас Laura Platinum К2</name>
+        <barcode>761736</barcode>
+      </offer>
+      <offer id="5583">
+        <price>580</price>
+        <categoryId>174030</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-786289-1.webp</picture>
+        <name>Матрас Территория сна Concept 02 80x195</name>
+        <barcode>786289</barcode>
+      </offer>
+      <offer id="5584">
+        <price>440</price>
+        <categoryId>174030</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-786309-1.webp</picture>
+        <name>Матрас Территория сна Concept 03 180x195</name>
+        <barcode>786309</barcode>
+      </offer>
+      <offer id="5585">
+        <price>460</price>
+        <categoryId>174030</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-869243-1.webp</picture>
+        <name>Детский матрас Askona Moms Love Baby 70x165</name>
+        <barcode>869243</barcode>
+      </offer>
+      <offer id="5586">
+        <price>440</price>
+        <categoryId>174030</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-869275-1.webp</picture>
+        <name>Детский матрас Askona Moms Love Young 80x160</name>
+        <barcode>869275</barcode>
+      </offer>
+      <offer id="5587">
+        <price>450</price>
+        <categoryId>174030</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-931234-1.webp</picture>
+        <name>Матрас Mr. Mattress Dias L 90x190</name>
+        <barcode>931234</barcode>
+      </offer>
+      <offer id="5588">
+        <price>380</price>
+        <categoryId>174030</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-950733-1.webp</picture>
+        <name>Матрас Mr. Mattress Duet 120x200</name>
+        <barcode>950733</barcode>
+      </offer>
+      <offer id="5590">
+        <price>700</price>
+        <categoryId>174007</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-734270-1.webp</picture>
+        <name>Планшет Xiaomi Redmi Pad 6GB/128GB китайская версия (графитовый серый)</name>
+        <barcode>734270</barcode>
+      </offer>
+      <offer id="5591">
+        <price>1150</price>
+        <categoryId>174007</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-854741-1.webp</picture>
+        <name>Планшет Xiaomi Redmi Pad Pro 5G 6GB/128GB международная версия (серый)</name>
+        <barcode>854741</barcode>
+      </offer>
+      <offer id="5592">
+        <price>750</price>
+        <categoryId>174007</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-867547-1.webp</picture>
+        <name>Планшет Xiaomi Redmi Pad SE 8.7 4GB/128GB (зеленый)</name>
+        <barcode>867547</barcode>
+      </offer>
+      <offer id="5595">
+        <price>750</price>
+        <categoryId>174023</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-498438-1.webp</picture>
+        <name>Универсальная коляска Verdi Optima (3 в 1, 9)</name>
+        <barcode>498438</barcode>
+      </offer>
+      <offer id="5597">
+        <price>2549</price>
+        <categoryId>174003</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-756785-1.webp</picture>
+        <name>Смартфон Apple iPhone 15 128GB (зеленый)</name>
+        <barcode>756785</barcode>
+      </offer>
+      <offer id="5598">
+        <price>3999</price>
+        <categoryId>174029</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-929961-1.webp</picture>
+        <name>Видеокарта MSI GeForce RTX 5070 Ti 16G Gaming Trio OC Plus</name>
+        <barcode>929961</barcode>
+      </offer>
+      <offer id="5600">
+        <price>2850</price>
+        <categoryId>174029</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-949617-1.webp</picture>
+        <name>Видеокарта MSI GeForce RTX 5070 12G Vanguard SOC</name>
+        <barcode>949617</barcode>
+      </offer>
+      <offer id="5603">
+        <price>3100</price>
+        <categoryId>174029</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-934901-1.webp</picture>
+        <name>Видеокарта MSI GeForce RTX 5070 Ti 16G Ventus 3X OC</name>
+        <barcode>934901</barcode>
+      </offer>
+      <offer id="5605">
+        <price>3499</price>
+        <categoryId>174006</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-934119-1.webp</picture>
+        <name>Ноутбук Apple MacBook Air 13&amp;#34; M4 2025 MC6T4</name>
+        <barcode>934119</barcode>
+      </offer>
+      <offer id="5608">
+        <price>3570</price>
+        <categoryId>174007</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-828486-1.webp</picture>
+        <name>Планшет Apple iPad Pro 13&amp;#34; 2024 5G 512GB (серебристый)</name>
+        <barcode>828486</barcode>
+      </offer>
+      <offer id="5609">
+        <price>3570</price>
+        <categoryId>174007</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-828500-1.webp</picture>
+        <name>Планшет Apple iPad Pro 13&amp;#34; 2024 5G 2TB (черный космос)</name>
+        <barcode>828500</barcode>
+      </offer>
+      <offer id="5611">
+        <price>1250</price>
+        <categoryId>174023</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-748662-1.webp</picture>
+        <name>Коляска-люлька Pituso Leticia Classic (511/CL, chocolate/brown metalic)</name>
+        <barcode>748662</barcode>
+      </offer>
+      <offer id="5612">
+        <price>1290</price>
+        <categoryId>174023</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-794413-1.webp</picture>
+        <name>Коляска-люлька Pituso Leticia Classic (404/CL, camel)</name>
+        <barcode>794413</barcode>
+      </offer>
+      <offer id="5614">
+        <price>320</price>
+        <categoryId>174015</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-318261-1.webp</picture>
+        <name>Триммер аккумуляторный Makita DUR181Z (без АКБ)</name>
+        <barcode>318261</barcode>
+      </offer>
+      <offer id="5615">
+        <price>1000</price>
+        <categoryId>174015</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-646687-1.webp</picture>
+        <name>Триммер бензиновый Patriot PT 595</name>
+        <barcode>646687</barcode>
+      </offer>
+      <offer id="5616">
+        <price>440</price>
+        <categoryId>174020</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-165548-1.webp</picture>
+        <name>Аккумулятор Exide Excell EB740 R+ (74Ah)</name>
+        <barcode>165548</barcode>
+      </offer>
+      <offer id="5617">
+        <price>650</price>
+        <categoryId>174020</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-375399-1.webp</picture>
+        <name>Аккумулятор VARTA Silver Dynamic AGM 570901076 (70Ah)</name>
+        <barcode>375399</barcode>
+      </offer>
+      <offer id="5618">
+        <price>700</price>
+        <categoryId>174023</categoryId>
+        <picture>https://demo.beseller.com/pics/items/b2b-shopby-932025-1.webp</picture>
+        <name>Детская прогулочная коляска Amarobaby Somnium (бежевый)</name>
+        <barcode>932025</barcode>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
